@@ -12,7 +12,7 @@ I've spent my career where biologics become drug substance: chromatography, vira
 
 ## Featured project
 
-### [Bioprocess CSF 2.0 Profile](https://github.com/Onyx-And-Malachite/bioprocess-csf2-profile)
+### [Downstream Purification Pharmaceuticals Process and CSF 2.0 NIST Cybersecurity GRC Framework](https://github.com/Onyx-And-Malachite/Downstream-Purification-Pharmaceuticals-Process-and-CSF-2.0-NIST-Cybersecurity-GRC-Framework)
 A NIST CSF 2.0 **Current vs. Target Profile** for a fictional GMP downstream purification suite, built as **compliance as code**.
 
 - 30 CSF 2.0 subcategories across all six functions, verified against NIST CSWP 29
@@ -21,8 +21,8 @@ A NIST CSF 2.0 **Current vs. Target Profile** for a fictional GMP downstream pur
 - Remediation roadmap, an access-control policy for GMP systems, and a ransomware-during-chromatography incident playbook
 - **Try it in your browser:** change one score and watch the priorities shift
 
-<a href="https://github.com/Onyx-And-Malachite/bioprocess-csf2-profile">
-  <img src="https://raw.githubusercontent.com/Onyx-And-Malachite/bioprocess-csf2-profile/main/reports/gap-chart.png" alt="CSF 2.0 Current vs Target chart" width="600">
+<a href="https://github.com/Onyx-And-Malachite/Downstream-Purification-Pharmaceuticals-Process-and-CSF-2.0-NIST-Cybersecurity-GRC-Framework">
+  <img src="https://raw.githubusercontent.com/Onyx-And-Malachite/Downstream-Purification-Pharmaceuticals-Process-and-CSF-2.0-NIST-Cybersecurity-GRC-Framework/main/reports/gap-chart.png" alt="CSF 2.0 Current vs Target chart" width="600">
 </a>
 
 ## Currently learning
