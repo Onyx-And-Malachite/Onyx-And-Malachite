@@ -35,9 +35,10 @@ A NIST CSF 2.0 **Current vs. Target Profile** for a fictional GMP downstream pur
 - **NIST AI RMF profile** for an ML model that predicts chromatography column performance
 - **Azure / Entra ID Conditional Access design** for MES users in a GMP environment
 
+<!-- Connect section: uncomment and add your links
 ## Connect
-- LinkedIn: _add your link_
-- Email: _optional_
+- LinkedIn: https://www.linkedin.com/in/your-handle
+-->
 
 ---
 <sub>Projects use fictional data for educational and portfolio purposes. No employer or proprietary information is included.</sub>
