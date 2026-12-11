@@ -1,4 +1,4 @@
-# Hi, I'm Onyx-And-Malachite
+# Hello Everyone, My name is Cornelius
 
 **Downstream pharmaceutical purification scientist moving into AI governance, risk & compliance (GRC) and cybersecurity.**
 
