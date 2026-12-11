@@ -1,6 +1,6 @@
 # Hello Everyone, My name is Cornelius
 
-**Downstream pharmaceutical purification scientist moving into AI governance, risk & compliance (GRC) and cybersecurity.**
+## Downstream pharmaceutical purification scientist moving into AI governance, risk & compliance (GRC) and cybersecurity.
 
 I've spent my career where biologics become drug substance: chromatography, viral inactivation, and UF/DF in a GMP environment. Now I'm applying that experience to securing and governing the systems that run regulated manufacturing, and the AI systems that will increasingly support it.
 
